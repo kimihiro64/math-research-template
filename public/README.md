@@ -91,9 +91,9 @@ python scripts/check.py --profile release
 
 The Comparator command requires a supported Linux host with Git, Go, Ruby,
 Rust/Cargo, Python, and Landrun. GitHub CI runs the pinned verifier stack.
-It pins the reviewed upstream `leanprover/lean4export` v4.34.0 source and
+It pins upstream `leanprover/lean4export` commit `cd26dd8`, which retains Lean v4.37.x support, and
 compiles that source unchanged with the generated repository's exact Lean
-v4.34.0 toolchain via `ELAN_TOOLCHAIN`. This keeps the exporter aligned with the repository's
+v4.37.1 toolchain via `ELAN_TOOLCHAIN`. This keeps the exporter aligned with the repository's
 `.olean` format without a fork or machine-local patch.
 
 ## Releases
