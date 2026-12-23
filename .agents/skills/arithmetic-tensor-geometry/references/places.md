@@ -40,6 +40,87 @@ $(W(A\cup B)-W(A))\log q$, with $W$ the planar half-perimeter. Exhibit
 the existing records first. A joint predicate on separate inputs
 requires its own construction.
 
+### Keep a common minor across places
+
+For a rank test, flatten once and choose a nonzero maximal minor
+over the coefficient field. Use that same minor at all finite
+places. A rank drop of $k$ modulo a prime ideal forces at least
+$k$ factors of the ideal in its determinant. To check this, factor
+the reduction through its column space, lift the factors, and
+expand the determinant in the rows of the difference. Terms with
+too few difference rows vanish. Distinct prime ideals can be
+combined, including distinct ideals over the same rational prime.
+
+At infinity form each Gram matrix **after** embedding in the complex
+numbers. Count a conjugate pair twice if using a single representative.
+The product formula applies to the original determinant. Do not assume
+that one conjugation on the coefficient field realizes all the local
+Gram matrices. Check the normalization on a scalar times the identity
+and include the denominator cost if clearing fractions.
+
+### Count precision on the same determinant
+
+For an integral matrix with extra marked columns, try to disprove
+that the extra columns leave the rank unchanged. At a prime ideal
+$P$, measure every column with the same $d$ integral rows. Require
+the ordinary readings to vanish modulo $P^e$ and the determinant
+on $d$ marked columns to be a unit modulo $P^e$.
+
+Here is a way to check the charge. Border an ordinary maximal minor
+with the marked columns and the measurement rows. Under unchanged
+rank, the bordered matrix still has rank at most the size of the
+ordinary minor. Zero its lower left block. In the determinant
+expansion every surviving term uses all $d$ changed rows.
+This costs $ed$ powers of $P$. Cancel the marked determinant only
+after checking the unit condition. For measurements over an
+extension, prove how the ideal power contracts to the base ring.
+At one prime, adding separate charges requires a joint argument.
+
+Check equality on $p^e$ times the identity with the identity
+appended. The ordinary determinant pays the full cost. A strict
+excess would be an error. Also record how the prime was found.
+A prime chosen to preserve an already known larger minor can
+certify the answer but supplies no independent discovery argument.
+
+When using arbitrarily accurate solutions, fix the equations or
+a finite list of systems first. A nonzero obstruction in a ring
+separated for the ideal cannot vanish to every order. The points
+may change. If the equations change without a finite bound, the
+obstruction may change too. For instance $p^e=0$ passes modulo
+$p^e$ at every requested level and fails in characteristic zero.
+
+### Test which average carries the obstruction
+
+A nonzero algebraic integer can be small at one embedding. Even a
+unit can have one conjugate arbitrarily close to zero. For example,
+the powers of $2-\sqrt{3}$ tend to zero while the conjugate powers
+grow and the norm stays one. Before replacing a local size by an
+average, decide whether the argument needs a geometric mean, an
+arithmetic mean or a bound at every place.
+
+For an expression with a fixed term and a variable integral term,
+try applying the product formula to the variable term first.
+Use the local triangle inequality to see what must be added to
+the observed sizes to dominate that term. Handle a zero variable
+term separately. Check that all places see the same global input
+and charge the addition before reporting a saving.
+
+### One selection for many thresholds
+
+When every place counts selected labels whose **same global score** is at
+least its threshold, sort the scores once in decreasing order. Keep the
+first $r$ labels using a fixed tie rule. At every threshold the count is
+the smaller of $r$ and the full count above or equal to the threshold.
+This also maximizes any nonnegative weighted sum of those counts. For
+scores 9, 7, 7, 3 and two slots the counts at 10, 7, 4, 3 are 0, 2, 2, 2.
+
+Check that the selection is legal, including any prerequisite labels.
+If two labels have scores 9 and 3 at one place and 3 and 9 at another,
+one retained label cannot reach 9 at both. Even with a common order,
+verify that one integral construction realizes the selected labels.
+A scalar divisibility count still needs a map to the placed tensor and
+an independent height estimate.
+
 ## Approximation and transfer
 
 The [source's transfer section](https://github.com/openai/math/blob/d8a83e95f2784780115951f4e26343f0de305676/preprints/Arithmetic-tensor-geometry-December-11-2026/build/main.tex#L5560-L6241)

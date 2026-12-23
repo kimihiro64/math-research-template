@@ -599,6 +599,258 @@ When readers coincide, check the product of their local coefficients
 at that site and count each summed symbol once. Recover the original
 entry, including its multiplicity, before pricing the wires.
 
+## Charge the image of simultaneous measurements
+
+For a finite comparison, specify the group of allowed inputs, the map to
+the full output tuple and the subgroup of changes that the test ignores.
+Compute the size of the image after that quotient. Multiplying coordinate
+counts requires the ability to prescribe those coordinates independently.
+For linear maps of integral lattices, keep the lattice indices when passing
+to residues. Rank over a field alone does not determine them.
+
+For example, take a positive integer modulus N and an integer d. As x
+runs through all residues, d x takes q = N / gcd(N, |d|) values because
+two inputs agree after multiplication exactly when their difference is a
+multiple of q. The joint readout (d x, d x) still has q values. The readout
+(d x, d y) has q squared values if x and y vary independently. Check the
+zero multiplier, modulus one, and a nonunit multiplier before using this
+count as a lower bound.
+
+Also distinguish observing a tuple from observing its sum. Modulo six,
+(2x, 4x) has three possible values and its sum always vanishes. If the
+argument only observes the sum, first combine the signed coefficients on
+each shared variable. If it observes the tuple, exhibit independent lifts
+or count its joint image directly.
+
+### Count overlaps before claiming rank loss
+
+When a tensor entry is discarded as soon as any one test succeeds,
+list the parameters eliminated by each test. Count a parameter hit by
+three tests once in the union and twice in the overcount. If each test
+has an upper bound, keep the unused part of each bound separate from
+the overcount. Full coverage at a total budget equal to the size of the
+parameter set requires every bound to be attained and every pair of
+sets to be disjoint. This follows by counting incidences in both orders.
+
+For example, let x range over all residues modulo six. Each condition
+2x = b eliminates two residues when b is even and none when b is odd.
+The targets 0, 2, 4 exhaust the residues. The targets 0, 0, 1 leave four
+residues, with two lost to duplication and two to the unattainable target.
+Before translating a coverage count into rank, prove that the surviving
+labels give independent contributions in the actual coefficient field.
+
+### Test whether two restrictions have one lift
+
+Suppose two measurements must use the same linear map from D to B.
+Write the requirements as q beta = x and beta j = y, composing
+right to left. Here q maps B onto W, j embeds W in D, x maps D
+to W, and y maps W to B. The two measurements agree on their
+overlap precisely when x j = q y.
+
+If q has a section s and j has a retraction r, this equality suffices.
+Set c = s x and take beta = c + (y - c j) r. Applying q kills the
+correction and composing with j on the right gives y. Without the
+equality even two identity maps q and j with distinct targets x and y
+give two soluble equations with no common solution. Charge the cost of
+one admissible lift, including its correction. Check that the splittings
+and the lift exist over the required ring and respect every restriction
+on the coefficients.
+
+Keep the order of the products when testing any remaining error.
+For a column b given by the first basis vector and a row v reading
+the last coordinate in dimension at least two, v b vanishes while
+b v sends the last vector to the first. If the error must be a
+boundary, test the required product in the image of the actual
+boundary map. Local corrections must agree where the charts overlap.
+
+### Decide whether a generator needs a normalization
+
+Before matching a chosen vector across two realizations, inspect the
+last operation that reads it. For a vanishing test, try to transport
+the kernel of a restriction map. For a coefficient or a signed sum,
+also check the scale and the sign. Write the direction of the map
+on vectors and the reverse direction on linear tests.
+
+First prove that the chosen local measurement detects the entire
+space it is meant to test. Check generation, extension to the boundary
+and the effect of forgetting support separately. If the proof uses
+connectedness, test a disconnected domain with an independent value
+on each component. Check for torsion before clearing denominators.
+A single normalized reading can miss a second direction.
+
+Keep one ambient test fixed when passing to several quotients. Allow
+a different lift for each quotient only if the caller permits it.
+Test this distinction on two different representatives of one class.
+Verify the resulting implication after extending scalars. Record
+whether a splitting preserves integrality or continuity before using
+it for a precision bound.
+
+### Test one vector in every column
+
+When several measurements act on the same unknown vector, keep one
+set of variables for it. For example, if two columns both copy the
+vector, their determinant vanishes. Choosing the two columns separately
+could produce the identity. Check whether each linear parametrization
+covers the intended inputs and whether their union covers every case.
+Over an infinite field a nonzero determinant polynomial then gives a
+witness on that space. Over a finite field a nonzero polynomial can
+vanish on the whole field.
+
+Try projecting all columns at once. Independent rows killing every
+column except the first can still see only one dimension in the
+projected matrix. A row that also kills the first column sees none.
+Test the boundary with a coordinate row of the identity.
+
+For a divisibility test keep a separate factor for each row in the
+first column and in the remaining columns. In a determinant term,
+one row supplies the first column. Multiply its first factor by the
+other rows' remaining factors. Take a common divisor across all
+choices of that row. Permuted diagonal matrices test sharpness for
+unrestricted entries. If the rows were transformed first, the
+divisor applies to the product of the two determinants. For example,
+doubling a row of the identity gives an even determinant without
+any factor of two in the original determinant.
+
+### Check which trace tests extend
+
+If a tensor records an obstruction, specify which endomorphisms may
+be inserted into a trace. Separate all maps on the original object,
+words in the available operators, and maps extending along the chosen
+deformation. Find the kernel of each family on the errors that can
+actually occur. Test whether the equation for extending a probe already
+forces its reading to vanish by cyclicity of trace.
+
+For a stress test, use two consecutive strictly upper triangular matrix
+units. Try to detect their commutator with traces of words. Then insert
+the reverse matrix unit and repeat the test. Check whether it extends
+through the first deformation and who supplies it in the construction.
+If the available tests miss the error, identify an independent source
+of probes before increasing word length or arithmetic precision.
+
+When a particular representative fails, list the observations that its
+replacement has to preserve. Include mixed products on the same input
+word. For a difference of traces, first test the difference against every
+allowed context. Two identical families with nonzero readings provide a
+control for any method that demands separate vanishing. If a reduction
+changes the representative, prove that one replacement works across all
+words. Check dimensions, fixed maps, and any bound on the space of lifts
+again on the replacement. Matching the observed values alone does not
+verify those conditions.
+
+Before using traces to decide a cost bound, fix the size, field and
+threshold. Look for two admissible representations with all the same
+word traces on opposite sides of that threshold. Compare one nilpotent
+block with several shorter blocks of the same total size. Check both a
+threshold that separates their costs and one that accepts both. Distinguish
+bounding every representative from finding one affordable representative.
+
+If traces miss the distinction, test the first power that acts by zero.
+Try to decide the bound with one operator evaluated at a power chosen
+from the threshold. Prove both directions for the whole proposed family.
+Check whether that operator remains available after specialization and
+charge for reading it. When the target uses only the image of a map,
+measure that image separately from its ambient space.
+
+### Test whether a higher rank lift gives back a scalar lift
+
+Before counting a gain from a larger module, try to recover the scalar
+data by taking a trace. Write the identity as a finite sum of vectors
+paired with linear functionals. Repeat with a different generating family,
+possibly of a different size. Expand both identities and exchange the two
+finite sums to check independence of the presentation.
+
+For each restriction, prove that the reduced module is obtained by base
+change and that the actions intertwine. Check that the scalar readings
+agree on overlaps. Before normalizing by the trace of the identity, test
+whether it is a unit in the coefficient ring. For a finite projective
+module, compare with the rank in each residue field. Test a prime dividing
+the rank as well as a field of characteristic zero. A failed division
+leaves open whether a different operation recovers the scalar data.
+
+### Check the trace after exchanging inputs
+
+If two lifts of the same data exchange a pair of tensor inputs, try
+an alternating observation. First check that it kills the difference
+between any two admissible lifts with the same restriction. Work in
+one quotient space throughout. Derive the sign by swapping the two
+arguments in the actual observation.
+
+For example, suppose column j reads out a vector x_j one way and a
+sum of the vectors -x_i with coefficients c_ij the other way, for i
+and j in the same finite index set. Independence over a field forces
+the coefficient matrix to be minus the identity by uniqueness of
+coordinates. Compare its trace with the trace required by the input
+relations. To infer trace zero from a zero sum of diagonal entries
+before lifting, use a common linear coefficient map that vanishes
+on the restriction kernel. Separate choices for the diagonal entries
+may lose this condition.
+
+For two columns in characteristic zero, trace zero conflicts with
+trace minus two. In characteristic two the identity has trace zero
+and gives both readouts on the standard basis. Even in characteristic
+zero, two identical vectors admit the negative of the exchange matrix
+with trace zero. Check both independence after projection and the
+coefficient characteristic before rejecting a construction.
+
+## Choose a slice after fixing the exceptional set
+
+For a difference of two projected measurements, write the order of
+choices. If the observer must work against every allowed exclusion in
+a product, fix that observer first. The slice and its representative
+may depend on the exclusion only when the quantifiers permit this.
+
+Test a diagonal, an entire exceptional fiber and their union. A slice
+chosen too early can disappear. For the selected slice, prove that the
+inverse image still satisfies the required size or codimension bound.
+Compute both projections on the same surviving representative. If one
+projection is constant, check its action in the measured degree. In
+unreduced homology the degree-zero contribution needs a separate check.
+
+## Test a proposed grouping before paying for its labels
+
+Write the two words 01 and 10 as separate rows. If the proposed
+principal term only sees the number of ones, it has to return the same
+row twice. Check this against a column that demands different entries.
+For a correction divisible by a common integer, take the difference
+within that column before bounding errors. Keep the residual distance
+to a multiple of the modulus. The correction can vary at every entry.
+
+For a larger group, track the shared diagonal error when summing
+differences. Charging it anew for every pair can lose the obstruction.
+Check singleton groups, an unused label, and a pair whose target
+difference is itself divisible. Apply this test only when equal labels
+force equal principal rows. A small rank by itself allows many
+different rows.
+
+## Use a finite comparison to prove that a search succeeds
+
+Start with the exact witness relation and a verifier. If the search
+never succeeds, derive a property valid at every finite stage. A
+different separating functional at each stage may give no uniform
+cost bound. For nested spaces, try separating the target from their
+union first. For a family without a countable enumeration, direct the
+search by finite subsets ordered by inclusion.
+
+Specify the comparison at one finite size. State what forces the
+diagonal, what certifies each allowed off-diagonal entry, and which
+resources the construction can actually use. Charge the same auxiliary
+spaces, precision, denominators and errors in the algorithm and its
+lower bound. A strict contradiction at one size can suffice. Check
+whether the proof ever needs a global spectral point.
+
+For example, if a failed search would force a matrix to be the identity,
+a factorization through fewer coordinates is impossible by rank. A
+matrix supplied with a known successful off-diagonal witness tests
+the implication only. Require an independent construction before
+claiming that the search must succeed. In an approximate comparison,
+use a lower bound that tolerates the actual errors.
+
+Check both a permanently unsuccessful family and one which gains
+a witness late. Separate existence of a finite witness from termination
+of a particular algorithm. The latter needs an effective enumeration
+covering the witnesses and a terminating verifier. A running time bound
+also requires control of the search depth and work at each stage.
+
 ## Test the search without supplying the answer
 
 Keep a known construction out of the generator inputs. Require recovery
