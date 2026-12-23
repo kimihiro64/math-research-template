@@ -1446,6 +1446,14 @@ cuts forces one fixed part to pay full price before any measurements
 are chosen. Distinguish a lower bound on the price from the upper
 construction needed for a contradiction.
 
+If the witness must survive changes to both inputs, keep all images
+in the same finite-dimensional target. Minimize dimension over
+adverse refinements that admit common refinements. Take the directed
+union over allowed choices of the old input, then minimize over
+shrinking queries. Prove monotonicity and directedness at each step.
+Select one vector in the resulting space and recover witnesses in
+reverse order. A common vector may still need different representatives.
+
 ## Entries to include in a calculation
 
 | Quantity | How to audit it |
