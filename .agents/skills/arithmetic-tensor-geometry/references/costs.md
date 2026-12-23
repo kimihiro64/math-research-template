@@ -1454,6 +1454,22 @@ shrinking queries. Prove monotonicity and directedness at each step.
 Select one vector in the resulting space and recover witnesses in
 reverse order. A common vector may still need different representatives.
 
+When extending an additive reading, identify the subgroup on which
+its values are forced. Compare rival descriptions on a common
+refinement and keep one extension for all summands. Establish any
+needed continuity, norm or height bound separately. If a normalized
+subtraction makes one contribution read zero, evaluate the residual
+with the same reading before crediting any saving.
+
+When many readings must use one representative, fix a lift and map
+changes in the kernel of the ambient map to changes of all readings
+at once. On a finite test span over a field, check every linear
+relation annihilating that image on the requested adjustment. Duality
+then puts the adjustment in the image. Record which refinements and
+tests precede the choice of lift. A fixed nonzero total removes one
+direction of variation. Check the ambient rank, coefficient sizes and
+denominators separately before charging a smaller cost.
+
 ## Entries to include in a calculation
 
 | Quantity | How to audit it |
