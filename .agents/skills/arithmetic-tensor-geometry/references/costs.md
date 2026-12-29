@@ -1470,6 +1470,61 @@ tests precede the choice of lift. A fixed nonzero total removes one
 direction of variation. Check the ambient rank, coefficient sizes and
 denominators separately before charging a smaller cost.
 
+For approximation on a compact carrier, record the order of the
+probes, shifts, deleted sets, lift, carrier and detecting map. Verify
+which probes extend to the region where the selected cycle bounds.
+In a punctured normed vector space, if the induced homology maps
+differ, the straight segment must hit zero at some input. There the
+norm of the difference is the sum of the endpoint norms. Keep that
+point dependent on the maps and prove any uniform margin separately.
+A carrier chosen after the probes can change when they change.
+
+If repeated lower bounds leave no working detector, build a wider
+one with an explicit return on the actual domain. For a compact
+carrier inside a coordinate chart, try a finite cover by equal balls
+whose doubles stay in the chart image. A straight homotopy within
+the spare radius can preserve every homology reading with one return
+map. Record the target shape, number of coordinates, tolerance and
+auxiliary data sizes separately. A positive tolerance on each carrier
+does not give a uniform precision budget. Keep exact recovery as the
+test for every subsequent reduction in width.
+
+### Discretizing a geometric detector with positive tolerance
+
+When a return tolerates coordinate error on a compact carrier, try a
+finite grid cover with a shared binary scale. In the maximum norm on
+complex coordinates, round both real components and add their errors.
+Define faces using balls with a common point on the carrier image.
+Normalize nonnegative distance weights that vanish outside the balls.
+Check that their sum is positive and that **every** allowed weighted
+average lies within tolerance of each common point. This gives a map
+on the entire complex, so a single return can work simultaneously for
+all subordinate continuous encoders.
+
+State the cover radius and the mesh before minimizing the label count.
+Record when the carrier is chosen and whether it varies with the class.
+Integer labels still have heights. Real weights and a continuous return
+carry costs of their own. Check these inputs before using the finite
+description for an arithmetic comparison or an algebraic construction.
+
+### Sharing one detector with a prescribed witness
+
+If representatives vary after restriction, first identify what must
+be recovered independently of the restriction. Quotient out the
+ambiguities of the readout and verify that an actual nonzero input
+survives. Check that the measurement on admissible representatives
+surjects onto this same space after every allowed restriction. A
+finite basis can then be lifted on one carrier for each restriction.
+
+To prescribe a particular lift of a nonzero input, subtract its
+current lift from the desired representative. This difference must
+belong to the kernel. Add the difference times a linear functional
+taking value one on the chosen input to the section. Recheck all
+admissibility constraints, especially any that are nonlinear.
+Verify the left inverse on the entire input space and the exact
+value on the chosen input. Count the input dimension separately from
+the sizes of the varying carriers and the ambient rank in the goal.
+
 ## Entries to include in a calculation
 
 | Quantity | How to audit it |
