@@ -35,6 +35,12 @@ Galois-to-shtuka construction, also use
 [absolute-shtuka](../absolute-shtuka/SKILL.md); its atlas distinguishes the
 Gaussian invariant field from the finite framed datum and Scholze's geometry.
 
+For general proof techniques that may work without a tensor model,
+consult the [GLN proof-method library](../mathematical-research/references/gln-proof-methods.md).
+It covers algebraic descent, uniformity, quantitative selection and
+spectral discreteness. Keep these distinct from the ATG cost theorem
+that supplies a decisive gap in a genuine ATG application.
+
 ## 1. Work backwards from failure
 
 Write the theorem, its logical negation, the parameter tending to infinity and

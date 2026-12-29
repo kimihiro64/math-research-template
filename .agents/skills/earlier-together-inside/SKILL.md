@@ -117,6 +117,15 @@ and their hypotheses. Do not treat a continuous extremum, asymptotic
 rewrite or counterfactual no-non-tree premise as a finite constructive
 selection theorem.
 
+## If the missing step is selection, not estimation
+
+Use the [general GLN proof-method library](../mathematical-research/references/gln-proof-methods.md)
+for weighted determinant pivots, shared centres, Hall alternating-path
+progress rates, and finite sparse-failure choice banks. A saving in the
+number of successful moves is not an algorithm until the moves can be
+found with the same joint constraints and a uniform cost bound.
+Normalize the actual error and retain the exact rank or degree gap.
+
 ## Return to the theorem
 
 - State the new exact inequality, prove its hypotheses on the original domain

@@ -109,6 +109,19 @@ check appropriate to the claim. Numerical exploration needs no Lean edit.
    If the test used different hypotheses, fix the test first. Keep
    experiments, cache data and search limits out of proof hypotheses.
 
+## Select a proof mechanism, not a favorite problem
+
+For a stalled argument or new general research question, consult the
+[GLN proof-method library](references/gln-proof-methods.md) by the actual
+obstruction: uniform counterexample normalization, field descent,
+finite-test budgets, dimension descent, arithmetic discreteness,
+dense uniqueness, common invariants, constructive basis selection,
+quantitative progress, finite choice compression, threshold allocation,
+spectral polynomial certificates, or intersection repair.
+Each entry names the pinned source, transfer conditions, an independent
+example, and a failure mode. Use only the relevant entry; do not force a
+Gaussian or tensor model onto an unrelated theorem.
+
 ## When the next step fails
 
 For a stalled bound use [Earlier, Together, Inside](../earlier-together-inside/SKILL.md).
