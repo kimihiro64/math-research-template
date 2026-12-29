@@ -95,6 +95,11 @@ prove a finite encoding, a constructive selection rule, and a uniform bit and
 operation bound over the original input domain. A rank bound alone is not
 a runtime bound.
 
+For the wider reciprocity/functoriality diagram, automorphic L-functions,
+motivic applications, trace formulas and geometric Langlands, use the
+[Langlands application atlas](../mathematical-research/references/langlands-application-atlas.md).
+Do not confuse a finite framed datum with an established global Langlands
+parameter; the actual realization and recovery arrows must be proved.
 For new proof routes also use [mathematical research](../mathematical-research/SKILL.md)
 and, if cancellations are lost, [Earlier, Together, Inside](../earlier-together-inside/SKILL.md).
 Record the specific source mechanism that supplies the decisive step; if

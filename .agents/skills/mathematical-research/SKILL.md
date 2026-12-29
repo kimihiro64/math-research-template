@@ -109,6 +109,18 @@ check appropriate to the claim. Numerical exploration needs no Lean edit.
    If the test used different hypotheses, fix the test first. Keep
    experiments, cache data and search limits out of proof hypotheses.
 
+## Use the correspondence, not just the proof tactics
+
+For arithmetic–geometric–spectral transfer, cohomological point counting,
+automorphic L-functions, functorial lifts, trace formulas, motives, joint
+monodromy, or geometric Langlands, consult the
+[Langlands application atlas](references/langlands-application-atlas.md).
+It routes problems through the reciprocity/functoriality diagram and
+requires construction of the relevant object, exact common observables,
+a theorem supplying new control, and recovery of the original goal.
+Use this separately from the GLN technique library: an application of a
+correspondence is more than borrowing a proof maneuver, while claims of
+a new correspondence require a proved bridge.
 ## Select a proof mechanism, not a favorite problem
 
 For a stalled argument or new general research question, consult the

@@ -41,6 +41,13 @@ It covers algebraic descent, uniformity, quantitative selection and
 spectral discreteness. Keep these distinct from the ATG cost theorem
 that supplies a decisive gap in a genuine ATG application.
 
+When arithmetic, geometric and spectral readouts may be linked by an
+actual reciprocity or functoriality theorem, consult the
+[Langlands application atlas](../mathematical-research/references/langlands-application-atlas.md)
+for the common-object diagram, tensor lift, trace formula and motivic
+recovery tests. Distinguish a proven correspondence from the independent
+ATG wire/entropy inequality; an analogy with a Langlands spectral
+parameter is not the required tensor-cost saving.
 ## 1. Work backwards from failure
 
 Write the theorem, its logical negation, the parameter tending to infinity and
