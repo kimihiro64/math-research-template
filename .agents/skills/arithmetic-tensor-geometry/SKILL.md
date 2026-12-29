@@ -24,6 +24,13 @@ must recover, which choices are shared and how an independent test could
 reject it. For a direct theorem, replace the failure implication below with
 the actual reduction.
 
+For irregular planar regions, shared patch responses, spectral non-tree information,
+finite-field filtrations, or geometric realization, consult the
+[Gaussian-model source atlas](references/gaussian-model.md). Its mass-priced
+cluster division is constructive; distinguish unconditional gluing from the
+contradictory no-non-tree hypothesis used in the source's vertex-shrink proof.
+Check the exact certificate and full evaluation/selection cost before transfer.
+
 ## 1. Work backwards from failure
 
 Write the theorem, its logical negation, the parameter tending to infinity and

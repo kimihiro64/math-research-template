@@ -101,6 +101,22 @@ Scaling the weights by $1/2$ halves that loss. With extra constraints on
 the $a_j$, prove that the optimizing signs are feasible before claiming
 sharpness. A support overlap alone cannot certify cancellation.
 
+## If the loss lies between regions
+
+Keep the exact value of every boundary response with one shared seam
+label, not one separately minimized response per region. Move the seam
+count inside the configuration weight; a bound on the number of seams
+is not a bound on their independent label assignments. Try a cut-marker
+projection, an exact conditional response, or a response-dominance
+certificate before bounding their total error. When trying to close a
+plateau, prove the alternative jointly: if the remainder is not tight,
+the complementary region must pay a specific cost or supply a specific
+improvement. The [Gaussian-model source atlas](../arithmetic-tensor-geometry/references/gaussian-model.md)
+records the actual planar cluster-mass and tight-set dichotomy theorems
+and their hypotheses. Do not treat a continuous extremum, asymptotic
+rewrite or counterfactual no-non-tree premise as a finite constructive
+selection theorem.
+
 ## Return to the theorem
 
 - State the new exact inequality, prove its hypotheses on the original domain
