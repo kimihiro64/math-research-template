@@ -198,6 +198,7 @@ ACTION_SKILLS: Final[dict[str, tuple[str, ...]]] = {
     "select-problem": ("research-triage",),
     "estimate-stalled": ("mathematical-research", "earlier-together-inside"),
     "tensor-comparison": ("mathematical-research", "arithmetic-tensor-geometry"),
+    "shtuka-realization": ("mathematical-research", "absolute-shtuka"),
     "design-module": ("proof-architecture", "lean-formalization"),
     "finite-replay": ("finite-certificates", "lean-formalization"),
     "checkpoint": ("research-progress",),

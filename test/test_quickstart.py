@@ -93,6 +93,7 @@ def check_skill_selection(child: Path, installed: set[Path]) -> None:
         "counterexample-search": ["mathematical-research"],
         "estimate-stalled": ["mathematical-research", "earlier-together-inside"],
         "tensor-comparison": ["mathematical-research", "arithmetic-tensor-geometry"],
+        "shtuka-realization": ["mathematical-research", "absolute-shtuka"],
         "prove-source-lemma": ["mathematical-research", "lean-formalization"],
         "discharge-hypothesis": ["mathematical-research", "lean-formalization"],
         "compile-consumer-edge": ["lean-formalization"],

@@ -28,6 +28,7 @@ running a research session.
 | Studying a source, finding the first unproved input, deriving a bound or looking for counterexamples | [mathematical-research](../.agents/skills/mathematical-research/SKILL.md) |
 | A signed estimate stalls or separate bounds lose cancellation | [earlier-together-inside](../.agents/skills/earlier-together-inside/SKILL.md) |
 | Encoding shared arithmetic indices, comparing wire costs or transferring tensor estimates across places | [arithmetic-tensor-geometry](../.agents/skills/arithmetic-tensor-geometry/SKILL.md) |
+| Constructing a common global shtuka, comparing adelic lattices or Frobenius legs, or realizing Galois data across places | [absolute-shtuka](../.agents/skills/absolute-shtuka/SKILL.md) |
 | Designing modules, moving definitions, planning imports or diagnosing a costly rebuild | [proof-architecture](../.agents/skills/proof-architecture/SKILL.md) |
 | Writing, repairing or auditing Lean proofs and checking their callers | [lean-formalization](../.agents/skills/lean-formalization/SKILL.md) |
 | Designing a certificate for a proved finite domain, generating rows or replaying coverage | [finite-certificates](../.agents/skills/finite-certificates/SKILL.md) |

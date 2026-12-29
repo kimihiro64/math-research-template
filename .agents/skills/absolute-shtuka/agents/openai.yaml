@@ -1,0 +1,7 @@
+interface:
+  display_name: "Absolute Shtuka Research"
+  short_description: "Compare adelic lattices and global Frobenius data"
+  default_prompt: "Use $absolute-shtuka to find a common arithmetic realization, check the precise GLN and geometric hypotheses, and derive the desired implication."
+
+policy:
+  allow_implicit_invocation: true

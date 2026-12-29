@@ -1,12 +1,12 @@
 # Math Research Template
 
 Start a Lean 4 research project with a precise statement, a record of the
-current proof gap and 14 local skills for Codex. **Describe what you want to
+current proof gap and 15 local skills for Codex. **Describe what you want to
 do in ordinary language.** The generated project tells Codex which guides to
 read and when to switch between them.
 
 [Try the example](#try-a-project) · [Start your own project](#start-your-own-project) ·
-[How skills work](#automatic-skill-selection) · [All 14 guides](#choose-a-skill) ·
+[How skills work](#automatic-skill-selection) · [All 15 guides](#choose-a-skill) ·
 [Optional MCP tools](#optional-mcp-tools) · [Continuous LTS goal](#start-a-continuous-left-to-solve-pipeline) ·
 [Contributing](CONTRIBUTING.md)
 
@@ -286,6 +286,7 @@ explain how to recognize a real reduction.
 | Find a proof route or check that proposed cases cover the whole theorem | [Mathematical research](.agents/skills/mathematical-research/SKILL.md) |
 | Recover structure lost in an inequality | [Earlier, Together, Inside](.agents/skills/earlier-together-inside/SKILL.md) |
 | Turn shared arithmetic data into a cost comparison | [Arithmetic tensor geometry](.agents/skills/arithmetic-tensor-geometry/SKILL.md) |
+| Construct a global arithmetic realization with Frobenius and adelic data | [Absolute shtuka research](.agents/skills/absolute-shtuka/SKILL.md) |
 | Screen or coordinate a Left to Solve math assignment | [Left to Solve](.agents/skills/left-to-solve/SKILL.md) |
 | Create and inspect a fresh project | [Research bootstrap](.agents/skills/research-bootstrap/SKILL.md) |
 | Organize proof dependencies and reusable results | [Proof architecture](.agents/skills/proof-architecture/SKILL.md) |

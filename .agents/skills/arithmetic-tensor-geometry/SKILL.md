@@ -30,6 +30,10 @@ finite-field filtrations, or geometric realization, consult the
 cluster division is constructive; distinguish unconditional gluing from the
 contradictory no-non-tree hypothesis used in the source's vertex-shrink proof.
 Check the exact certificate and full evaluation/selection cost before transfer.
+For a common adelic realization, Frobenius flow, two-leg comparison or
+Galois-to-shtuka construction, also use
+[absolute-shtuka](../absolute-shtuka/SKILL.md); its atlas distinguishes the
+Gaussian invariant field from the finite framed datum and Scholze's geometry.
 
 ## 1. Work backwards from failure
 
