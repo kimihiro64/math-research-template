@@ -43,6 +43,61 @@ These statements require the actual embedded surface map, not merely a drawing o
 
 **Scale audit.** B_g can be enormous. Polynomial B_g for g = O(log n) controls the number of vertices in a cluster, not the number of boundary assignments or internal states. A binary label on b independent boundary ports has 2^b assignments. A polynomial number of ports is not a polynomial-size explicit response table. To use this division as part of an exact polynomial procedure, either bound independent active ports logarithmically, construct a polynomial implicit representation closed under gluing, or give an exact alternative polynomial optimizer. A fixed g yields bounded cluster size independent of n but can leave linearly many seams. At G>8n the cut bound in genus zero permits no intercluster darts at all; on a connected graph this is one cluster, not a smaller optimization problem.
 
+### Independent weighted extension of the cut decay
+
+The raw vertex-count mass in the source can be replaced by any supplied
+nonnegative additive vertex weights. This is an independent symbolic
+deduction, not a named source theorem or a kernel-audited formalization.
+Let W be their total, M(C) their sum on C plus G times the outgoing dart
+count, and keep the same heavy rule and alternating fixed-receiver
+ordering. Write D_s for crossing darts and I_s for crossing darts incident
+to any moving cluster in round s. Every moved cluster's mass is paid by
+48G times its joining edge count. Joining edges are distinct across movers,
+and they cease to be crossing edges. Therefore
+$$
+48G D_{s+1}+G I_s\le48G D_s.
+$$
+The mass of a receiver grows by at most a factor of 49, using the same
+payment and its outgoing dart count.
+
+Let K_s count the darts between clusters staying fixed in both rounds.
+Each ordered stationary pair (R,S) has one round where R precedes S.
+Its absence of a heavy later fixed receiver forces
+48G d_s(R,S)<=M_s(R)+M_{s+1}(R).
+Contract the connected stationary clusters in the actual planar quotient
+and suppress parallel edges. A simple planar graph has a degeneracy
+ordering with out-degree at most five (by Euler's planar edge bound and
+successive vertex deletion). Orient according to that ordering, charge
+each parallel bundle to its tail, then double for darts. This gives
+$$
+48G K_s\le10\sum_R(M_s(R)+M_{s+1}(R))
+\le20(W+G D_s).
+$$
+The crossing dart inventory is covered by the two moved inventories and
+K_s. Twice the sum of the two paid merge inequalities, followed by this
+cover and the light bound, gives
+$$
+96G D_{s+2}\le94G D_s+2G K_s\le95G D_s+W.
+$$
+Iterating with rho=95/96,
+$$
+G D_{2j}\le\rho^j G D_0+W(1-\rho^j).
+$$
+If W>0, choosing j>=96 ln(max(1,G D_0/W)) makes G D_{2j}<=2W.
+If W=0, iteration eventually eliminates all intercluster darts. For
+G=2^g and j=96g, the bound G D<=D_0+W holds. These constants use
+oriented crossing darts (two per ordinary edge). The genus-zero assumption
+is decisive at the planar-degeneracy step; no arbitrary nonplanar
+constraint projection is covered.
+
+This form lets an independently proved additive information ledger replace
+raw vertex mass. It does not prove that a heavy merge preserves a nonlinear
+optimization target, that all information is additive, or that a merged
+patch has a polynomially enumerable exact response. Establish those
+conditions separately before optimizing. In a bit-complexity argument
+choose the scale from explicitly represented rational/integer charges, not
+an uncomputable real or unknown optimal value.
+
 ## 2. Exact patch responses and shared gluing
 
 Primary sources:
