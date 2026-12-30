@@ -10,8 +10,12 @@ The Langlands program is a network of precise conjectures and theorems, not
 one universal proof principle for all mathematics. Its various versions have
 different base fields, categories and hypotheses. Do not call the anonymous
 GLN release accepted mathematics on the basis of declaration names or a
-claimed successful Lean check. The source-level directions below are research
-leads and must be audited before reliance. In particular, a GLN headline
+claimed successful Lean check. Use the built source's exact declarations and proofs as research tools
+now; a fresh independent replay of the entire release is not a prerequisite
+for extracting a method or applying a theorem whose actual hypotheses and
+conclusion match the target. Record the build status as reported or verified.
+A claim matching a standard external conjecture still requires the precise
+statement translation. In particular, a GLN headline
 claim is not a license to assume the corresponding classical statement.
 
 ## 1. Organize the search around the correspondence diagram
@@ -385,8 +389,11 @@ definitions and intermediate theorem names. Follow the exact theorem,
 not just a name that resembles the classical conjecture. Check quantified
 fields, representations, exceptional places, embeddings, cohomological
 construction, normalizations, nonempty witnesses and noncomputable
-definitions. Audit axioms and dependencies with the pinned toolchain,
-and prove the translation to independently defined objects. In particular,
+definitions. For a final theorem or public claim, audit its relevant axioms and
+dependencies with the pinned toolchain and prove the translation to
+independently defined objects. For exploratory application, read the actual
+local source and work with its stated theorem without requiring a whole-release
+replay. Verify the specific dependency boundary when it matters to the result. In particular,
 existence of a certified object is different from polynomial discoverability.
 
 For each actual application record:
