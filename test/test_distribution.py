@@ -2,6 +2,7 @@ from __future__ import annotations
 
 import json
 import os
+import re
 import shutil
 import subprocess
 import sys
@@ -273,6 +274,22 @@ def test_generated_child_has_fresh_public_index(tmp_path: Path) -> None:
     assert "ExampleTheorem/Assembly/ResearchMode.lean" in tracked
     assert "MATHLIB_PORTING.md" in tracked
     assert "SIBLING_CAPABILITIES.md" in tracked
+    # The proof-closing decision index must carry all of its linked recipes.
+    skill = child / ".agents/skills/mathematical-research"
+    proof_index = skill / "references/proof-closure-mechanisms.md"
+    assert proof_index.is_file()
+    assert "proof-closure-mechanisms.md" in (skill / "SKILL.md").read_text(encoding="utf-8")
+    recipe_links = re.findall(
+        r"\]\((proof-closure-[^#)]+\.md)#mechanism-(\d+)\)",
+        proof_index.read_text(encoding="utf-8").split("### Detailed obstruction index", 1)[1],
+    )
+    assert recipe_links
+    assert len({number for _, number in recipe_links}) == len(recipe_links)
+    for file, number in recipe_links:
+        content = (proof_index.parent / file).read_text(encoding="utf-8")
+        assert f' id="mechanism-{number}"' in content
+    assert (proof_index.parent / "proof-closure-source-map.md").is_file()
+    assert not any(name.startswith(".agents/") for name in tracked)
     candidate_facade = (child / "ExampleTheorem" / "Mathlib.lean").read_text(encoding="utf-8")
     candidate_manifest = (child / "MATHLIB_PORTING.md").read_text(encoding="utf-8")
     sibling_catalog = (child / "SIBLING_CAPABILITIES.md").read_text(encoding="utf-8")

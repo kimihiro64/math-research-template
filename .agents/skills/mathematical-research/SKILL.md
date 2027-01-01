@@ -129,6 +129,19 @@ Consult its [source finder](../arithmetic-tensor-geometry/references/tensor-curv
 before selecting a problem. Separate the stated result from the application
 to the requested coefficient, variety or local map.
 
+## Choose how to close the hard step
+
+Read the [proof-closing decision index](references/proof-closure-mechanisms.md)
+when a universal implication, exact identity, or witness construction has
+stalled. Choose the card matching the exact unpaid implication and read its
+linked detailed recipe; read genuinely complementary cards too. Each card
+specifies a source proof construction, required hypotheses, closure step, and
+failure/cost test. Apply it to the original data, deriving a new implication
+with a named caller. Merely renaming the obstruction is not progress. For a
+quantitative or algorithmic goal, account for all representation and selection
+costs. When a shared canonical template is available, prefer its current index
+to an outdated project copy. Preserve all project-specific restrictions.
+
 ## Select a proof mechanism, not a favorite problem
 
 For a stalled argument or new general research question, consult the
