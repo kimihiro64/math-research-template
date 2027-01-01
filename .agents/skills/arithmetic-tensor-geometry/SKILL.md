@@ -1,16 +1,30 @@
 ---
 name: arithmetic-tensor-geometry
-description: "Use to study or formalize arithmetic tensor geometry, design and optimize tensor representations, or compare shared indices, local restrictions, wire costs, dyadic errors and adelic prices. Excludes routine tensor programming and generic numerical linear algebra."
+description: "Use for arithmetic tensor geometry (ATG), arithmetic tensor curve applications (ATC, OpenAI family 389), adelic prices, shared-index costs, global reciprocity, Selmer classes, cycle support and period comparisons. Excludes routine tensor programming and generic numerical linear algebra."
 ---
 
 # Arithmetic Tensor Geometry
 
-Use this as a method for proving a **specific implication**. The aim is to
-make a hypothetical failure produce a tensor that is expensive by a lower
-bound and cheap by an independently constructed upper bound. Sometimes the
-result is only a lower bound on a representation. Say so.
+Choose the route by the mathematical question.
 
-The mathematical reference is the December 11, 2026 preprint
+- **Arithmetic tensor curve (ATC).** For OpenAI's December 31, 2026 series,
+  a marked curve, global Langlands group, harmonic regulator, geometric
+  origin, or change of tensor price, use the
+  [comparison checks](references/tensor-curve.md) and
+  [39-paper source finder](references/tensor-curve-series.md).
+  Start with the observable the answer must preserve. For example, a
+  Selmer class requires its extension data even when the Euler factors
+  are known. Use the original paper for the exact hypotheses.
+- **Tensor cost.** For a restriction, a wire, a shared selector or a
+  contradiction from upper and lower costs, use the procedure below.
+  Identify the implication from a hypothetical failure to an expensive
+  tensor and construct the cheap representation independently.
+- **Both.** If a wire construction is meant to yield sections or a
+  comparison across places, exhibit the admissible price and check
+  Paper I, Theorem 2.2 with the same tensor powers. If GLN supplies the
+  action, name the map carrying its marked data into the curve comparison.
+
+The reference for the planar cost route is the December 11, 2026 preprint
 [Arithmetic tensor geometry](https://github.com/openai/math/blob/d8a83e95f2784780115951f4e26343f0de305676/preprints/Arithmetic-tensor-geometry-December-11-2026/paper.pdf)
 ([pinned source](https://github.com/openai/math/blob/d8a83e95f2784780115951f4e26343f0de305676/preprints/Arithmetic-tensor-geometry-December-11-2026/build/main.tex)).
 Read the actual theorem and standing conventions before citing a transfer.
@@ -48,6 +62,7 @@ for the common-object diagram, tensor lift, trace formula and motivic
 recovery tests. Distinguish a proven correspondence from the independent
 ATG wire/entropy inequality; an analogy with a Langlands spectral
 parameter is not the required tensor-cost saving.
+
 ## 1. Work backwards from failure
 
 Write the theorem, its logical negation, the parameter tending to infinity and

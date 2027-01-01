@@ -1,7 +1,7 @@
 interface:
   display_name: "Arithmetic Tensor Geometry"
-  short_description: "Test arithmetic problems with shared-index tensors"
-  default_prompt: "Use $arithmetic-tensor-geometry to translate this problem into a tensor comparison and audit both directions."
+  short_description: "Compare arithmetic tensors, curves and Galois data"
+  default_prompt: "Use $arithmetic-tensor-geometry to choose the cost or arithmetic tensor curve comparison and check the first missing implication."
 
 policy:
   allow_implicit_invocation: true

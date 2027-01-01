@@ -6,6 +6,13 @@ extracted from one implementation. Use it when an arithmetic quantity may be
 read as geometry, representation data, or a spectral observable, or when two
 different problems appear to share an L-function or a symmetry.
 
+For the December 31, 2026 arithmetic tensor curve series, use the
+[paper index](../../arithmetic-tensor-geometry/references/tensor-curve-series.md)
+and [comparison checks](../../arithmetic-tensor-geometry/references/tensor-curve.md).
+Check these results before treating a case below as open. In particular,
+distinguish the local conjugacy question in X, the cycle image on a fixed
+variety in XVI and numerical period comparisons in XXIX.
+
 The Langlands program is a network of precise conjectures and theorems, not
 one universal proof principle for all mathematics. Its various versions have
 different base fields, categories and hypotheses. Do not call the anonymous

@@ -285,7 +285,7 @@ explain how to recognize a real reduction.
 | Check whether a proposed result is new, interesting and useful | [Research triage](.agents/skills/research-triage/SKILL.md) |
 | Find a proof route or check that proposed cases cover the whole theorem | [Mathematical research](.agents/skills/mathematical-research/SKILL.md) |
 | Recover structure lost in an inequality | [Earlier, Together, Inside](.agents/skills/earlier-together-inside/SKILL.md) |
-| Turn shared arithmetic data into a cost comparison | [Arithmetic tensor geometry](.agents/skills/arithmetic-tensor-geometry/SKILL.md) |
+| Compare tensor costs or apply the arithmetic tensor curve to reciprocity, cycles and periods | [Arithmetic tensor geometry](.agents/skills/arithmetic-tensor-geometry/SKILL.md) |
 | Construct a global arithmetic realization with Frobenius and adelic data | [Absolute shtuka research](.agents/skills/absolute-shtuka/SKILL.md) |
 | Screen or coordinate a Left to Solve math assignment | [Left to Solve](.agents/skills/left-to-solve/SKILL.md) |
 | Create and inspect a fresh project | [Research bootstrap](.agents/skills/research-bootstrap/SKILL.md) |

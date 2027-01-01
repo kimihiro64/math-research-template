@@ -121,6 +121,14 @@ a theorem supplying new control, and recovery of the original goal.
 Use this separately from the GLN technique library: an application of a
 correspondence is more than borrowing a proof maneuver, while claims of
 a new correspondence require a proved bridge.
+
+For the arithmetic tensor curve, the global Langlands group, mixed
+reciprocity, support of Selmer classes or comparisons between tensor
+prices, use [arithmetic tensor geometry](../arithmetic-tensor-geometry/SKILL.md).
+Consult its [source finder](../arithmetic-tensor-geometry/references/tensor-curve-series.md)
+before selecting a problem. Separate the stated result from the application
+to the requested coefficient, variety or local map.
+
 ## Select a proof mechanism, not a favorite problem
 
 For a stalled argument or new general research question, consult the
