@@ -20,7 +20,8 @@ mechanism. The detailed table below is searchable by obstruction.
 | --- | --- |
 | force a global equality from an error term | [Common probe and zero-error propagation (3)](proof-closure-global-bounds.md#mechanism-3), [strict amplification (2)](proof-closure-global-bounds.md#mechanism-2) |
 | find a witness rather than prove it exists | [Frame saturation (5)](proof-closure-joint-rank.md#mechanism-5), [rank plateau / improving block (29)](proof-closure-joint-rank.md#mechanism-29), [weighted basis (90)](proof-closure-joint-rank.md#mechanism-90) |
-| charge many interacting choices without overcounting | [Joint rank projection (32)](proof-closure-joint-rank.md#mechanism-32), [amortized staircase (77)](proof-closure-joint-rank.md#mechanism-77) |
+| charge many interacting choices without overcounting | [Amortized staircase (77)](proof-closure-joint-rank.md#mechanism-77) |
+| control optimizer stability across many perturbation directions | [Joint chain refinement and Hessian trace (32)](proof-closure-joint-rank.md#mechanism-32) |
 | recover hidden data from finite tests | [Nilpotent probe (21)](proof-closure-spectral.md#mechanism-21), [trace coordinates (68)](proof-closure-joint-rank.md#mechanism-68), [character separation (80)](proof-closure-spectral.md#mechanism-80) |
 | go from approximate to exact, including denominators | [Fixed supply (1)](proof-closure-global-bounds.md#mechanism-1), [precision drops (56)](proof-closure-geometric-lifts.md#mechanism-56), [exact scaling law (78)](proof-closure-spectral.md#mechanism-78) |
 | lift, descend, or glue a geometric object | [Cocycle obstruction (74)](proof-closure-geometric-lifts.md#mechanism-74), [support union (94)](proof-closure-geometric-lifts.md#mechanism-94), [defect and lift (93)](proof-closure-joint-rank.md#mechanism-93) |
