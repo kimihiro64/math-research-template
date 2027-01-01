@@ -59,6 +59,10 @@ least one nontrivial example before imposing a universal definition.
    way to the original conclusion. A beautiful construction is not yet
    a proof of an unrelated conjecture.
 
+## Build a failure carrier and its opposing sign law
+
+For contradiction proofs, read [common-object obstruction construction](references/obstructions.md). Work backward from the actual bad witness and the desired nonzero pairing. Build the two classes in one ambient setting, prove isotropy and a separating nonzero readout, then independently prove the sign/orthogonality restriction on the admissible perturbations. A finite common-label cancellation drill in that reference explains the distinction between an exact witness extractor and a uniformly discoverable polynomial selector.
+
 ## Exploit the structural laws
 
 - **Degree and modification:** price every filtration jump through the
