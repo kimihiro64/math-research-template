@@ -44,3 +44,17 @@ Recording a rule is governance, not mathematical progress.
   parameter or omit admitted families without a proved tail bound.
 - **Corrected action:** Search for a uniform witness rule or verify only a
   theorem-proved finite remainder; label the result evidence until formalized.
+## Selecting a conjecture by a demonstrated closing operation
+
+- **Trigger:** An original full-proof request leaves the choice of problem open,
+  or an existing discretionary candidate has stalled without a decisive gain.
+- **Required preflight check:** Apply the closure-first admission gate in
+  `research-triage`. Record the current open-status evidence, actual instantiated
+  source operation, proved gain on the hardest implication and complete coverage.
+- **Prohibited action:** Promote a conjecture because it looks like a source
+  proof; spend repeated sessions on equivalent residuals or successful finite
+  cases without a uniform proof mechanism; claim progress from bookkeeping.
+- **Corrected action:** Keep a candidate provisional until a real key comparison
+  or certified counterexample is demonstrated. Check the exact original theorem
+  after each pass. Reuse proven work, reject a broken route, and select only on
+  mathematical evidence, not a conjecture's prestige or an invented success rate.

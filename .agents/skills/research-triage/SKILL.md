@@ -33,6 +33,50 @@ that explicitly targets only a special case or a reduction.
   dependencies. Exclude a consequence of a disallowed hypothesis even when
   restated as an apparently weaker bound. Keep comparisons visible.
 
+## Closure-first admission for an open choice of full theorem
+
+When the goal is an original complete proof and the problem is not fixed,
+work backwards from a demonstrated closing mechanism, not forwards from a
+famous conjecture. A candidate is not the selected research target until the
+following checks have been made:
+
+1. **Current open status.** Check the exact statement against current primary
+   literature, corrections, preprints and relevant local proof records. Reject
+   a settled claim, a weaker theorem, and (when originality is required) a
+   simple discharge of someone else's stated conditional hypothesis.
+2. **Concrete source operation.** Extract the actual proof operation and its
+   hypotheses from a proved source. Instantiate it on arbitrary legal inputs
+   of the candidate. Structural resemblance, a common vocabulary, or a new
+   equivalent definition is not evidence that the operation transfers.
+3. **Demonstrated decisive gain.** Before promoting a candidate, derive an
+   original, rigorous comparison that controls the obstruction in the required
+   direction. Specify the exact residual, the quantitative margin or strict
+   decrease, and why the construction covers all inputs. An unproved new
+   inequality of essentially the same strength as the conjecture is not a
+   demonstrated gain. A certified counterexample to the original statement
+   qualifies directly. A finite proof remainder qualifies only with a proved
+   uniform cutoff and an executable coverage argument.
+4. **Full proof skeleton.** Write the actual consuming implication and every
+   remaining step, with justified closure of the hardest step and all
+   complements. Separate steps with proofs from speculative gaps. If an
+   essential construction or uniform estimate has no known derivation, mark
+   the candidate provisional and attack that gap before committing a long
+   research session. Never imply that an unsolved conjecture is guaranteed
+   solvable merely because a proof plan exists.
+5. **Falsification and reassessment.** Try legal equality cases, transitions,
+   adversarial examples, and the first plausible counterargument. Set a
+   mathematical stop condition: no decisive gain after the concrete operation
+   has failed and no distinct source-backed repair remains. Preserve the
+   derivations and only reopen on new mathematical evidence. Numerical tests
+   are diagnostics, not proof of admission. Do not start another expensive
+   scan, scaffold, or formalization to disguise an unpaid implication.
+
+On each checkpoint, judge progress by the original conclusion: identify the
+specific newly proved implication that reduces the unpaid work. If none,
+record that fact and revisit admission before allocating another long pass.
+A technique library is an inventory, not a reason to select a conjecture.
+This gate governs discretionary target selection; it does not authorize
+abandoning a user-fixed theorem or claiming that a proof is complete.
 ## Decide what the work would contribute
 
 For original research, require a supported answer to each question.
